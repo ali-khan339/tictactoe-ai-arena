@@ -1,0 +1,17 @@
+time,matchup,player_x,player_o,winner,moves
+2026-11-15 04:54:41,You vs Random (Easy),You,Random (Easy),You,5
+2026-11-15 04:56:45,You vs Minimax (Hard),You,Minimax (Hard),Draw,9
+2026-11-15 04:57:59,Naqeeb vs Kaif,Naqeeb,Kaif,Kaif,8
+2026-11-15 05:24:50,You vs Minimax (Hard),You,Minimax (Hard),Draw,9
+2026-11-16 06:27:27,Abdullah vs Naqeeb,Abdullah,Naqeeb,Draw,9
+2026-11-16 06:28:56,You vs ML Player (Medium),You,ML Player (Medium),Draw,9
+2026-11-16 06:29:52,2 vs 3,2,3,2,7
+2026-12-22 08:11:22,You vs ML Player (Medium),You,ML Player (Medium),You,7
+2026-12-22 08:13:24,Abdullah vs Naqeeb,Abdullah,Naqeeb,Abdullah,9
+2026-12-22 20:29:44,Abdullah vs Mutahir,Abdullah,Mutahir,Draw,9
+2026-12-22 20:31:19,Abdullah vs Naqeeb,Abdullah,Naqeeb,Abdullah,7
+2026-12-22 20:34:25,Abdullah vs Mutahir,Abdullah,Mutahir,Abdullah,5
+2026-12-22 20:36:29,Abdullah vs Kaif,Abdullah,Kaif,Abdullah,5
+2026-12-22 20:36:58,Abdullah vs 2,Abdullah,2,Abdullah,5
+2026-12-22 20:39:41,You vs Random (Easy),You,Random (Easy),You,7
+2026-12-22 20:59:23,You vs ML Player (Medium),You,ML Player (Medium),ML Player (Medium),6
